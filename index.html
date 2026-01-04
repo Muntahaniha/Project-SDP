@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login | Class Activities Manager</title>
+</head>
+<body>
+    <header>
+        <h1>Class Activities & Feedback Manager</h1>
+        <p>Academic Activity & Feedback System</p>
+    </header>
+    <hr>
+    <section>
+        <h2>Login</h2>
+        <form action="user-dashboard.html" method="GET">
+            <fieldset>
+                <legend>Login Information</legend>
+                <label>Email:</label><br>
+                <input type="email" name="email" required><br><br>
+                <label>Password:</label><br>
+                <input type="password" name="password" required><br><br>
+                <label>Role:</label><br>
+                <select name="role">
+                    <option value="student">User (Student)</option>
+                    <option value="authority">Authority</option>
+                    <option value="admin">Admin</option>
+                </select><br><br>
+                <input type="submit" value="Login">
+            </fieldset>
+        </form>
+        <p>New user? <a href="signup.html">Create an account</a></p>
+    </section>
+    <footer>
+        <p>&copy; 2026 Class Activities Manager</p>
+    </footer>
+</body>
+</html>
